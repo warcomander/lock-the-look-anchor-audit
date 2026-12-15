@@ -1,7 +1,9 @@
 """Lock the Character, Lock the Look (final rebuild): 7/7 anchor-audit formula.
 
-Every shot is scored against seven identity anchors and regenerated
-unless it passes 7/7, so drift is caught in stills before motion.
+Every shot is scored against seven identity anchors (face, hair,
+outfit, palette, proportions, prop, silhouette) and regenerated
+unless it passes 7/7, so drift is caught in stills before motion,
+one locked voice is recorded before faces, and the finish is fixed.
 Writes the 995-character formula to /output/entry.txt.
 """
 
